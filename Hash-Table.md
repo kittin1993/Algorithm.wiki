@@ -8,3 +8,6 @@ Hash table; Hash Set; PriorityQueue
 ### H-Index:
 my solution: O(nlogn)
 Using hash table: O(n)
+
+### Longest substring without repeating characters:
+using hash table O(n) -> exceed time limit
