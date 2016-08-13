@@ -11,3 +11,4 @@ Using hash table: O(n)
 
 ### Longest substring without repeating characters:
 using hash table O(n) -> exceed time limit
+Using a boolean table, set true/false to character. what is the complexity?
