@@ -9,6 +9,9 @@ The Boyer-Moore Vote Algorithm solves the majority vote problem in linear time O
 
 https://en.wikipedia.org/wiki/Boyer%E2%80%93Moore_majority_vote_algorithm
 
-### Combination Sum III
+### Combination Sum I/II/III
+DFS(Depth first Search)
 Recursion  --->> Very Important
 Sum 减去第一个数，剩下的 n-1个数是否能凑到 sum - num[1]...
+
+Sort Array can help to remove duplicates
