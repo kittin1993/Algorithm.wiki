@@ -15,3 +15,7 @@ Recursion  --->> Very Important
 Sum 减去第一个数，剩下的 n-1个数是否能凑到 sum - num[1]...
 
 Sort Array can help to remove duplicates
+
+### Search for a Range
+Binary Search: Average Complexity (O(logn))
+当题目出现复杂度要求为(O(logn)) 而且要search 什么东西时，想到为BS
