@@ -19,4 +19,5 @@ Sort Array can help to remove duplicates
 ### Search for a Range
 Binary Search: Average Complexity (O(logn))
 当题目出现复杂度要求为(O(logn)) 而且要search 什么东西时，想到为BS
+
 mid = left + (right - left)/2
