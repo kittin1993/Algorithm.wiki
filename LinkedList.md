@@ -11,3 +11,14 @@ trick: 在所给的list前面加一个node， 题目被简化
 
 ### Sort List:
 (Merge Sort)
+
+
+LinkedList find Middle (Using tortoise and hare algorithm):
+private ListNode findMiddle(ListNode head) {
+        ListNode slow = head, fast = head.next;
+        while (fast != null && fast.next != null) {
+            fast = fast.next.next;
+            slow = slow.next;
+        }
+        return slow;
+    }  
