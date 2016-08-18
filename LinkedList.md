@@ -4,6 +4,10 @@ trick: 在所给的list前面加一个node， 题目被简化
 （head也可能被删除）
 
 Insertion Sort List:
+(Insertion Sort)
 在最前面加一个dummy node
 
 ** 如果要对head进行操作，移动或者删除，考虑最前面加一个dummy节点（不然没办法对head进行操作）
+
+Sort List:
+(Merge Sort)
