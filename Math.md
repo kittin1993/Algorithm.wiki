@@ -4,3 +4,11 @@ a^b % x = (a % x) ^ b % x
 ### mySqrt:
 平方根不会大于 （n/2 ＋ 1）
 所以利用BS在 0 ～ （n/2 ＋ 1）之间搜索就行
+
+### Water and Jug Problem:
+if mx + ny = z, there is a solution
+Using Greatest common divisor
+https://en.wikipedia.org/wiki/Greatest_common_divisor
+
+gcd(a,0)= a
+gcd(a,b)= gcd(b, a mod b)
