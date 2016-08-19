@@ -13,7 +13,8 @@ trick: 在所给的list前面加一个node， 题目被简化
 (Merge Sort)
 
 
-LinkedList find Middle (Using tortoise and hare algorithm):
+### LinkedList find Middle (Using tortoise and hare algorithm):
+
 private ListNode findMiddle(ListNode head) {
         ListNode slow = head, fast = head.next;
         while (fast != null && fast.next != null) {
@@ -22,3 +23,5 @@ private ListNode findMiddle(ListNode head) {
         }
         return slow;
     }  
+
+当题目要求in place 的时候，不要束缚于只对原List进行操作， 可以建立一个dummy的head然后重新建立list
