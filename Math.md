@@ -11,4 +11,5 @@ Using Greatest common divisor
 https://en.wikipedia.org/wiki/Greatest_common_divisor
 
 gcd(a,0)= a
+
 gcd(a,b)= gcd(b, a mod b)
