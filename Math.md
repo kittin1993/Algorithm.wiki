@@ -25,3 +25,5 @@ Given an array **_primes_**
 所有的 ugly number 都是 **_primes_** 里面的number 和已经得到的ugly number 乘积的结果
 
 https://discuss.leetcode.com/topic/34841/java-three-methods-23ms-36-ms-58ms-with-heap-performance-explained
+
+Ugly Number II
