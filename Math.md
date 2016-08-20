@@ -19,3 +19,7 @@ gcd(a,b)= gcd(b, a mod b)
 
 https://en.wikipedia.org/wiki/Roman_numerals
 
+### Ugly Number Series:
+Super Ugly Number:
+Given an array _primes_    
+所有的 ugly number 都是 primes 里面的number 和已经得到的ugly number 乘积的结果
