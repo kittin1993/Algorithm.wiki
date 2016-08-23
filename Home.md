@@ -1,9 +1,10 @@
-Welcome to the Algorithm wiki!
-
 ****Floyd's cycle-finding algorithm****
 https://en.wikipedia.org/wiki/Cycle_detection#Tortoise_and_hare
 
 ****In java, the difference of string == NULL and string == ""****
-http://stackoverflow.com/questions/4802015/difference-between-null-and-empty-java-string
+http://stackoverflow.com/questions/4802015/difference-between-null-and-empty-java-string     
 
-****Input is string, consider the string == null***
+Input is string, consider the string == null
+
+### KMP algorithm:
+Find substring in string
