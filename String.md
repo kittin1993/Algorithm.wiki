@@ -13,3 +13,5 @@ int[] arr = new int[26];
 s.split("\\s") string split by space;
 if s is " ", result is "", length is 0;
 if s is something without space like "word", result is s itself, length is 1;
+
+判断是不是digit -> Character.isDigit(char);
