@@ -5,6 +5,8 @@ For example:
 Find a peek:
 find mid 看左边右边哪边有解，然后扔掉另一边
 
+> 在Binary Tree上求什么，要想到用divide & conquer，求左子树，求右子数然后再求整体！
+
 BST traversal:
 前序中序后序 Recursion/non Recursion 两种方法都要掌握
 http://noalgo.info/832.html
