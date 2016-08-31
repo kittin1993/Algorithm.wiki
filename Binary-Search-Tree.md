@@ -21,4 +21,17 @@ Binary Tree Zigzag Level Order Traversal (Collections.reverse() to reverse a lis
 
 
 ### Validate Binary Search Tree
-using inorder traversal —》 后面那个一定要大于前面那个，如果小于等于 return false
+Solution 1:
+using inorder traversal ->     
+后面那个一定要大于前面那个，如果小于等于 return false
+
+Solution 2:
+Divide and Conquer ->      
+左边是否valid， 右边是否valid， 左边最大的是否小于root， 右边最小的是否大于root      
+class ResultType{     
+    int min, max;
+    boolean isBST;
+}
+
+考点：
+insert/delete a node
