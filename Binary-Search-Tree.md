@@ -6,6 +6,8 @@ Find a peek:
 find mid 看左边右边哪边有解，然后扔掉另一边
 
 BST traversal:
-前序中序后序
+前序中序后序 Recursion/non Recursion 两种方法都要掌握
 http://noalgo.info/832.html
 
+### Validate Binary Search Tree
+using inorder traversal —》 后面那个一定要大于前面那个，如果小于等于 return false
