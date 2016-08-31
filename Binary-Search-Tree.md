@@ -13,8 +13,10 @@ http://noalgo.info/832.html
 
 DFS:
 
-BFS:
-Binary Tree Level Order Traversal -> Typical BFS question
+BFS:         
+Typical BFS question:
+Binary Tree Level Order Traversal (BFS template!!!! Must know!)
+Binary Tree Zigzag Level Order Traversal (Collections.reverse() to reverse a list)
 
 
 ### Validate Binary Search Tree
