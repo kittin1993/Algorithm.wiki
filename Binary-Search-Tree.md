@@ -29,8 +29,8 @@ Solution 2:
 Divide and Conquer ->      
 左边是否valid， 右边是否valid， 左边最大的是否小于root， 右边最小的是否大于root      
 class ResultType{     
-    int min, max;
-    boolean isBST;
+    int min, max;      
+    boolean isBST;       
 }
 
 考点：
