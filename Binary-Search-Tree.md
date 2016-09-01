@@ -37,5 +37,8 @@ class ResultType{
 given a range x->y, print all nodes in this range     
 search the node which equals to x, then use inorder traversal until node equals to y.
 
+### Binary Search Tree Iterator
+其实就是从小到大输出，用inorder traversal 解决从小到大输出问题
+
 考点：
 insert/delete a node
