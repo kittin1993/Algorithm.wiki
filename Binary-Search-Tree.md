@@ -40,5 +40,11 @@ search the node which equals to x, then use inorder traversal until node equals 
 ### Binary Search Tree Iterator
 其实就是从小到大输出，用inorder traversal 解决从小到大输出问题
 
+### Count Complete Tree Nodes    
+因为是complete tree，只有最后一行个数左右可能不同，所以只要算一半就行
+判断右边有没有leaves，如果没有，那么右边node数是固定的，少一level，结果为1<<h-1 + countNodes(root.left)
+如果有，那么左边数是固定的，最后一行都是满的，结果为1<<h + countNodes(root.right)
+
+
 考点：
 insert/delete a node
