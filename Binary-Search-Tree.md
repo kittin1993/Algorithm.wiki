@@ -48,3 +48,7 @@ search the node which equals to x, then use inorder traversal until node equals 
 
 考点：
 insert/delete a node
+
+Delete node ->      
+可以改值，也可以进行指针操作    
+建立一个dummy node 使 dummyNode.left = root, 使root变成普通的node 不需要再take care cornor cases
