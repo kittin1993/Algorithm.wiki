@@ -33,5 +33,9 @@ class ResultType{
     boolean isBST;       
 }
 
+### Search a range in BST
+given a range x->y, print all nodes in this range     
+search the node which equals to x, then use inorder traversal until node equals to y.
+
 考点：
 insert/delete a node
