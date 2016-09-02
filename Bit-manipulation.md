@@ -7,3 +7,7 @@ XOR 可以用来消除都存在的东西，然后剩下不相同的东西
 I 两个一样的 用XOR消除     
 II 三个一样的 将每一个bit加起来 sum = sum%3, 多余的那个就属于多的那一个    
 III 利用不一样的bit 区分两个数，需要两轮
+
+
+### Maximum Product of Word Lengths
+How to use bit manipulation?
