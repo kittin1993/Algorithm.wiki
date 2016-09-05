@@ -1,0 +1,27 @@
+Dynamic Programming:
+利用已知的小规模的／子问题的结果 求得最后的问题的结果。
+
+Example:
+### Triangle
+从上往下
+void dfs(int x, int y, int sum){     
+    if(x == n){
+       answer = min(answer, sum);          
+       return;
+    }
+}
+
+为了优化可以进行 可行性剪枝和最优性剪枝
+//  dfs 代表从当前点 x, y 到最底层的距离
+int dfs(int x, int y){        
+   if(x == n)       
+       return 0;
+
+   if(hash[x][y] != -1){     
+       return hash[x][y];
+    }
+   hash[x][y] = min(dfs(x+1, y+1), dfs(x+1, y)) + tri[x][y];      
+   return hash[x][y];    
+}
+
+dfs(0,0)是最后的
