@@ -1,5 +1,6 @@
 Dynamic Programming:
 利用已知的小规模的／子问题的结果 求得最后的问题的结果。
+每一步都要是最优解
 
 Example:
 ### Triangle
