@@ -4,12 +4,20 @@
 每一步都要是最优解
 最最一开始的最优解就是初始化～～
 
-4 elements：
-1. 状态 state
-2. 方程 function  （状态之间的联系 ： 怎么通过已经得到的小状态算得大状态）
-3. 初始化  Initialization (最极限的小状态）
-4. 答案 Answer（最大的状态是什么）
+4 elements：      
+1. 状态 state      
+2. 方程 function  （状态之间的联系 ： 怎么通过已经得到的小状态算得大状态）     
+3. 初始化  Initialization (最极限的小状态）    
+4. 答案 Answer（最大的状态是什么）    
 
+如何想到利用DP：
+1. 不能 sort, 元素之间的顺序不能打乱，只能利用原始顺序
+2. find the minimum/maximum result
+3. decide whether something is possible or not
+4. count all possible solutions( Count!! not list!!!)
+(如果是要求list， 那肯定是search， 因为DP 在处理小问题时只保留一个最优解， 所以不可能list 所有的解）    
+
+DP 本质是 Memorize Search，不用重复计算已经获得的结果，将已经获得的结果记录下来 
 
 ## Example:
 ### Triangle
