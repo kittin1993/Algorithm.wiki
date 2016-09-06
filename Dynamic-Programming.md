@@ -28,7 +28,7 @@ Types of DP:
 
 ## Example:
 ### 1) Matrix DP:    
-Triangle
+Triangle       
 从上往下
 void dfs(int x, int y, int sum){     
     if(x == n){
@@ -52,10 +52,10 @@ int dfs(int x, int y){
 
 dfs(0,0)是最后的
 
-Unique Paths & Unique Paths II   
+Unique Paths & Unique Paths II          
 state： 从00 到ij有几条路
 initialization： 初始化第一行和第一列    
 
-Minimum Path Sum
+Minimum Path Sum        
 
 ### 2) Sequence DP
