@@ -59,3 +59,24 @@ initialization： 初始化第一行和第一列
 Minimum Path Sum        
 
 ### 2) Sequence DP
+
+Longest Increasing Subsequence      
+i. O(n^2)
+state: f[i] 前i个数字中， 以第i个数结尾的最长的increasing subsequence的长度
+function: f[i] = max{f[i], f[j]+1 , j < i && num[j] < num[i]}
+initializaiton: f[0... n-1] = 1;
+answer: max{f[0...n-1]}
+ii.O(nlogn)
+state: f[i] 长度为i的最大的数最小是多少
+function： 找到第一个大于nums[i] 得数，然后更新成i
+initilization: f[0...n-1] = Integer.MAX_VALUE (长度最长为n)
+answer: 最后一个不为Integer.MAX_VALUE 的数
+
+Jump Game:
+State: f[i] 表示能否跳到第i个位置
+Function： f[j] == true  并且 j能跳到i
+initialization: f[0] = true, other are false
+answer: f[n-1]
+
+但DP time complexity is O(n^2) 超过了要求
+可以用O(n) 解决
