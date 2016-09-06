@@ -80,3 +80,9 @@ answer: f[n-1]
 
 但DP time complexity is O(n^2) 超过了要求
 可以用O(n) 解决
+
+Jump Game II:
+State: f[i] 表示前i个数，到第i个数的最小的jump是多少
+function：min{f[j]} + 1
+initialization: f[0] = 0
+answer: f[n-1]
