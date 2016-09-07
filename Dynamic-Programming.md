@@ -86,3 +86,7 @@ State: f[i] 表示前i个数，到第i个数的最小的jump是多少
 function：min{f[j]} + 1
 initialization: f[0] = 0
 answer: f[n-1]
+
+Word Break:
+DP -> Time Complexity O(n^2)
+Time Complexity can be improved 
