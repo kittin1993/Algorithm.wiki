@@ -51,4 +51,6 @@ insert/delete a node
 
 Delete node ->      
 可以改值，也可以进行指针操作    
-建立一个dummy node 使 dummyNode.left = root, 使root变成普通的node 不需要再take care cornor cases
+建立一个dummy node 使 dummyNode.left = root, 使root变成普通的node 不需要再take care cornor cases      
+
+将binary tree输出成一个序列，BFS更加节省空间，preorder更占用空间
