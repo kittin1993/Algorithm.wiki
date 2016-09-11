@@ -7,4 +7,8 @@ http://stackoverflow.com/questions/4802015/difference-between-null-and-empty-jav
 Input is string, consider the string == null
 
 ### KMP algorithm:
-Find substring in string
+Find substring in string       
+
+### Reservoir_sampling or Knuth's shuffle
+http://www.geeksforgeeks.org/reservoir-sampling/          
+Linked List Random Node
