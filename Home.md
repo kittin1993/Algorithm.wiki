@@ -10,5 +10,8 @@ Input is string, consider the string == null
 Find substring in string       
 
 ### Reservoir_sampling or Knuth's shuffle
-http://www.geeksforgeeks.org/reservoir-sampling/          
-Linked List Random Node
+http://www.geeksforgeeks.org/reservoir-sampling/       
+when to use reservoir sampling:
+each item has the equal chance to be returned, do not consume a lot of memory          
+
+Linked List Random Node -> do not have to have fixed length
