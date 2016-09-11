@@ -1,7 +1,10 @@
-### Remove Duplicates from Sorted List II:
+### Remove Duplica### tes from Sorted List II:
 所有重复的节点都要去掉！！
 trick: 在所给的list前面加一个node， 题目被简化
 （head也可能被删除）
+
+### Intersection of Two Linked Lists:
+一个节点先遍历A再遍历B， 另一个节点先便利B再便利A， 两个节点碰到一起则为所求节点
 
 ### Insertion Sort List:
 (Insertion Sort)
