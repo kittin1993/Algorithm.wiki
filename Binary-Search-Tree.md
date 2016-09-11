@@ -8,6 +8,7 @@ find mid 看左边右边哪边有解，然后扔掉另一边
 ## 在Binary Tree上求什么，要想到用divide & conquer，求左子树，求右子数然后再求整体!
 ## 对Binary Search Tree进行inorder遍历， 就可以得到排序后的结果
 
+
 ### BST traversal:
 前序中序后序 Recursion/non Recursion 两种方法都要掌握
 http://noalgo.info/832.html
@@ -17,6 +18,7 @@ preorder/inorder/postorder reconstruction (list -> BST; array -> BST)都要掌�
 
 Convert Sorted List to Binary Search Tree (inorder reconstruction)      
 Construct Binary Tree from Inorder and Postorder Traversal
+Construct Binary Tree from Preorder and Inorder Traversal
 
 ***
 
