@@ -15,7 +15,11 @@ http://noalgo.info/832.html
 ### BST reconstruction:
 preorder/inorder/postorder reconstruction (list -> BST; array -> BST)都要掌握
 
-Convert Sorted List to Binary Search Tree (inorder reconstruction)
+Convert Sorted List to Binary Search Tree (inorder reconstruction)      
+Construct Binary Tree from Inorder and Postorder Traversal
+
+－－－－－－－－－－－－－－－－－－－－－－－－－－－－－－
+***
 
 DFS:
 
