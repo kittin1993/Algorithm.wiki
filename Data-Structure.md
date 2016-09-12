@@ -1,0 +1,20 @@
+A way to organize data and provides some methods to support operation to data stream.
+
+Linear Data Structure
+* Queue
+* Stack
+* Hash
+
+Tree Data Structure
+* Heap
+* Interval Tree
+
+Queue        
+O(1) push O(1) pop O(1) top  always used for BFS      
+
+Stack      
+O(1) push O(1) pop O(1) top
+
+Largest Rectangle in Histogram
+能够枚举实现O(n^2) 则一定不是DP （DP一般都是情况太多没办法枚举，DP过后才能达到O(n^2)的复杂度）
+brutal force: 两层循环一个起点一个终点遍历一遍
