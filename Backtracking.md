@@ -8,4 +8,8 @@ backtracking -> 如果可行就继续， 如果不可行就后退然后再寻找
 经典解法：
 https://discuss.leetcode.com/topic/46162/a-general-approach-to-backtracking-questions-in-java-subsets-permutations-combination-sum-palindrome-partioning/2
 
+
+Classic Problem:
+N-Queen
+
  
