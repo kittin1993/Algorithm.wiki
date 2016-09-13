@@ -17,4 +17,6 @@ O(1) push O(1) pop O(1) top
 
 Largest Rectangle in Histogram
 能够枚举实现O(n^2) 则一定不是DP （DP一般都是情况太多没办法枚举，DP过后才能达到O(n^2)的复杂度）
-brutal force: 两层循环一个起点一个终点遍历一遍
+brutal force: 两层循环一个起点一个终点遍历一遍        
+
+找到左边第一个比他大的或第一个比他小的 -> 用stack来实现
