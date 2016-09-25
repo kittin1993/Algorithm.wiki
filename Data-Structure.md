@@ -9,10 +9,10 @@ Tree Data Structure
 * Heap
 * Interval Tree
 
-Queue        
+### Queue        
 O(1) push O(1) pop O(1) top  always used for BFS      
 
-Stack      
+### Stack      
 O(1) push O(1) pop O(1) top
 
 Largest Rectangle in Histogram
@@ -26,4 +26,15 @@ brutal force: 两层循环一个起点一个终点遍历一遍
 找到左边第一个比他小的：
 则利用cur <= (), 就pop()
                  
-该种情况下，如果起点为1 那么就浪费了， 因为左边2 比他大，所以他一定没办法得到最大的结果，所以要进行优化      
+该种情况下，如果起点为1 那么就浪费了， 因为左边2 比他大，所以他一定没办法得到最大的结果，所以要进行优化  
+
+### Hash    
+Insert o(1) Delete o(1) Find o(1)
+Hash function
+What is the difference between HashTable, HashSet, HashMap?
+HashSet only has key, no value (inherited from hashMap)
+HashMap has key/value, uses hash table to implement Map interface. Permits null value and one null key.
+Map interface maps keys to values(instead of dictionary classes)
+
+HashTable is thread-safe! -> synchronization increases overhead
+HashMap has higher efficiency
