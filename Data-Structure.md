@@ -39,7 +39,8 @@ Map interface maps keys to values(instead of dictionary classes)
 HashTable is thread-safe! -> synchronization increases overhead      
 HashMap has higher efficiency         
 
-联想到数据库：
-no relation: key value  -> complexity o(1)
-relation: B- tree   -> complexity o(logn) 
-因此 no relation 更快 
+_联想到数据库：_
+_no relation: key value  -> complexity o(1)_
+_relation: B- tree   -> complexity o(logn) _
+_因此 no relation 更快_ 
+
