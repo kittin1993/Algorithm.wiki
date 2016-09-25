@@ -31,10 +31,15 @@ brutal force: 两层循环一个起点一个终点遍历一遍
 ### Hash    
 Insert o(1) Delete o(1) Find o(1)
 Hash function
-What is the difference between HashTable, HashSet, HashMap?
-HashSet only has key, no value (inherited from hashMap)
-HashMap has key/value, uses hash table to implement Map interface. Permits null value and one null key.
-Map interface maps keys to values(instead of dictionary classes)
+What is the difference between HashTable, HashSet, HashMap?              
+HashSet only has key, no value (inherited from hashMap)       
+HashMap has key/value, uses hash table to implement Map interface. Permits null value and one null key.      
+Map interface maps keys to values(instead of dictionary classes)       
 
-HashTable is thread-safe! -> synchronization increases overhead
-HashMap has higher efficiency
+HashTable is thread-safe! -> synchronization increases overhead      
+HashMap has higher efficiency         
+
+联想到数据库：
+no relation: key value  -> complexity o(1)
+relation: B- tree   -> complexity o(logn) 
+因此 no relation 更快 
