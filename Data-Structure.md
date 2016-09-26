@@ -51,4 +51,10 @@ APR func : magic number 33 ( 33 进制）
 
 Solution to solve collision:
 Open hashing:
+using a linkedlist -> if collision, add node at the end
 Close hashing:
+if collision, store in the next empty space
+
+Rehash:
+一般情况下， 实际元素的个数与哈希表的大小是1/10的比例时，冲突可以接受，再大冲突就会很多，复杂度就不能保持在o(1)
+
