@@ -30,7 +30,7 @@ brutal force: 两层循环一个起点一个终点遍历一遍
 
 ### Hash    
 Insert o(1) Delete o(1) Find o(1)
-Hash function
+
 What is the difference between HashTable, HashSet, HashMap?              
 HashSet only has key, no value (inherited from hashMap)       
 HashMap has key/value, uses hash table to implement Map interface. Permits null value and one null key.      
@@ -43,4 +43,6 @@ _联想到数据库：_
 _no relation: key value  -> complexity o(1)_
 _relation: B- tree   -> complexity o(logn) _
 _因此 no relation 更快_ 
+
+Hash function
 
