@@ -46,3 +46,9 @@ _因此 no relation 更快_
 
 Hash function
 key -> hash function (尽量随机， 减少冲突）-> map to a memory address
+md5 % hashSize
+APR func : magic number 33 ( 33 进制）
+
+Solution to solve collision:
+Open hashing:
+Close hashing:
