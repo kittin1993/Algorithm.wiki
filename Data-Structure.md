@@ -66,3 +66,11 @@ linkedlist is used to keep track of order
 
 Longest consecutive sequence
 
+
+Heap:
+add o(logn)
+remove o(logn)
+min/max o(1)
+
+Implementation: Dynamic Array
+Binary tree
