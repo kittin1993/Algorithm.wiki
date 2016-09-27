@@ -74,3 +74,8 @@ min/max o(1)
 
 Implementation: Dynamic Array
 Binary tree
+
+Find Median from Data Stream
+
+Interval Tree:
+
