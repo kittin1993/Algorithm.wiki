@@ -58,3 +58,11 @@ if collision, store in the next empty space
 Rehash:
 一般情况下， 实际元素的个数与哈希表的大小是1/10的比例时，冲突可以接受，再大冲突就会很多，复杂度就不能保持在o(1)
 
+LRU cache:
+LinkedHashMap = DoublyLinkedList + hashMap
+HashMap<Key, DoulyLinkedList> 
+用hashMap<key, DoulyLinkednode>
+linkedlist is used to keep track of order
+
+Longest consecutive sequence
+
