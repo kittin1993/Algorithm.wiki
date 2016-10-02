@@ -67,7 +67,7 @@ linkedlist is used to keep track of order
 Longest consecutive sequence
 
 
-Heap:
+### Heap
 add o(logn)
 remove o(logn)
 min/max o(1)
