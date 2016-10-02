@@ -72,6 +72,13 @@ add o(logn)
 remove o(logn)
 min/max o(1)
 
+use priority queue to implement, 
+PriorityQueue <> queue = new PriorityQueue<>();
+如果不implement comparator， 是从小到大排列， 因此poll时， 为最小值，
+
+PriorityQueue <> queue = new PriorityQueue<>(Collections.reverseOrder());
+此时为从大到小排列
+
 Implementation: Dynamic Array
 Binary tree
 
