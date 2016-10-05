@@ -9,6 +9,8 @@ Best Time to Buy and Sell Stock III：
 从前面往后traverse一遍， 找第i个点前面最大的profit
 从后面往前traverse一遍， 找第i个点后面最大的profit
 
+maximum subarray difference(lintcode):
+
 ### Majority Element I/II/III:
 
 Using Boyer-Moore Vote Algorithm ->
