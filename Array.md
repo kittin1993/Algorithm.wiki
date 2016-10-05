@@ -5,6 +5,10 @@ Product of Array Except Self:
 
 Improved Algorithm -> http://blog.csdn.net/wzy_1988/article/details/46916179
 
+Best Time to Buy and Sell Stock III：
+找到一个切点，找他前面最大的profit， 找他后面最大的profit， 两者相加就是最大值
+
+
 ### Majority Element I/II/III:
 
 Using Boyer-Moore Vote Algorithm ->
