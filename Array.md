@@ -43,3 +43,5 @@ Container With Most Water;
 ### Rotate Array:
 k may be larger than array's length, so k = k % nums.length
 
+Questions:
+Next Permutation
