@@ -2,12 +2,12 @@
 从前往后扫一遍数组， 再从后往前扫一遍数组
 
 Product of Array Except Self:
-
 Improved Algorithm -> http://blog.csdn.net/wzy_1988/article/details/46916179
 
-Best Time to Buy and Sell Stock III：
+Best Time to Buy and Sell Stock III：         
 找到一个切点，找他前面最大的profit， 找他后面最大的profit， 两者相加就是最大值
-
+从前面往后traverse一遍， 找第i个点前面最大的profit
+从后面往前traverse一遍， 找第i个点后面最大的profit
 
 ### Majority Element I/II/III:
 
