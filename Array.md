@@ -43,5 +43,12 @@ Container With Most Water;
 ### Rotate Array:
 k may be larger than array's length, so k = k % nums.length
 
+### Maximum Subarray:
+sum[i] = a[1] + a[2] + a[3] + ......+ a[i]
+sum[i.....j] = sum[j] - sum[i-1]
+
+calculate the sum array, it because the maximum value of sum[j] - sum[i]
+like buy stock and sell
+
 Questions:
 Next Permutation
