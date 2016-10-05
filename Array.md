@@ -1,4 +1,7 @@
-### Product of Array Except Self:
+### Forward and Backward problem
+从前往后扫一遍数组， 再从后往前扫一遍数组
+
+Product of Array Except Self:
 
 Improved Algorithm -> http://blog.csdn.net/wzy_1988/article/details/46916179
 
