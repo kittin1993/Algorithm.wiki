@@ -19,3 +19,14 @@ III 利用不一样的bit 区分两个数，需要两轮
 ### Repeated DNA Sequences
 ### rangeBitwiseAnd
 How to use bit manipulation?
+
+### find the lowest bit 1
+x & (x-1) xor x
+
+100100
+100011 &
+----------   当 x 与 x-1 &之后，只有最低位的1改变了～其他位置都不改变
+100000
+100100 xor
+----------
+000100
