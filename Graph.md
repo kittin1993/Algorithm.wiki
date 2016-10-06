@@ -12,10 +12,10 @@ solution:
 2. linkedlist  next 表示所映射的node， next.next 表示实际连接的node （weakness -> 破坏list结构 advantage: save O(n) space
 
 两道题：
-Copy List with Random Pointer (directed Graph)
-Clone Graph (Undirected Graph)
+### Copy List with Random Pointer (directed Graph)
+### Clone Graph (Undirected Graph)
 
 3 steps:
-1. get all nodes (BFS -> queue to implement)
-2. copy nodes (using hashMap to contain relation)
-3. copy relationship
+1. get all nodes (BFS -> queue to implement)          
+2. copy nodes (using hashMap to contain relation)         
+3. copy relationship             
