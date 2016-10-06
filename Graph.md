@@ -18,4 +18,17 @@ solution:
 3 steps:
 1. get all nodes (BFS -> queue to implement)          
 2. copy nodes (using hashMap to contain relation)         
-3. copy relationship             
+3. copy relationship       
+
+Topological Sorting
+
+A->B->C->A 该种情况不能排序 （循环）
+
+A -> B A的出度是1， B的入度是1
+2 steps：
+1. find all nodes 入度是 0， 放入队列
+2. 取出一个node， 所有它block的点的入度都减1， 如果此时有点的入度变成了0， 将其放入队列
+   直到队列变empty
+
+（类似BFS）
+     
