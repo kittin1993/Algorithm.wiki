@@ -19,4 +19,6 @@ N-Queen
 
 Palindrome partitioning
 
+palindrome partitioning II
+word break II
  
