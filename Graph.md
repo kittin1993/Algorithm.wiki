@@ -26,9 +26,12 @@ A->B->C->A 该种情况不能排序 （循环）
 
 A -> B A的出度是1， B的入度是1
 2 steps：
-1. find all nodes 入度是 0， 放入队列
-2. 取出一个node， 所有它block的点的入度都减1， 如果此时有点的入度变成了0， 将其放入队列
+1. using a hashtable and calculate the in-degree of each node, store in the table
+2. find all nodes 入度是 0， 放入队列
+3. 取出一个node，放入最终的arraylist， 所有它block的点的入度都减1， 如果此时有点的入度变成了0， 将其放入队列
    直到队列变empty
-
 （类似BFS）
-     
+4. 返回最终的arraylist
+
+Example:
+Course Schedule
