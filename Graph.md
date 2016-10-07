@@ -36,6 +36,9 @@ A -> B A的出度是1， B的入度是1
 Example:
 Course Schedule
 
-BFS
+### DFS
 permutation
 subsets
+＝> 既是backtrack又是DFS
+
+DFS 其实就是用recursion的方式实现n重循环
