@@ -17,6 +17,6 @@ N-Queen
 2. o(1) 利用hashMap             
 但由于NQueen最多只做个十几，此时可以被cache因此即使是循环也不一定比o(1)的hashmap 慢            
 
-
+Palindrome partitioning
 
  
