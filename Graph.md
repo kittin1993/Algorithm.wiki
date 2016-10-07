@@ -35,3 +35,7 @@ A -> B A的出度是1， B的入度是1
 
 Example:
 Course Schedule
+
+BFS
+permutation
+subsets
