@@ -63,3 +63,6 @@ DFS : o(n^2) o(n!)
 BFS:  o(m) o(n)
 1. graph traverse (每个node只经历一遍）
 2. find the shortest path in a simple graph
+
+BFS + DFS :    
+Word Ladder ii
