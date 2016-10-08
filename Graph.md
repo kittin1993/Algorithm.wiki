@@ -53,3 +53,13 @@ time o(n+m) since m is much larger than n, equals o(m)
 space o(n) every vertex will go into the queue once and get out of the queue once
 
 Word Ladder  -> BFS level order traverse  **Very Important!!!**
+
+### Summary
+
+DFS : o(n^2) o(n!) 
+1. find all possible solutions
+2. permutation / subsets
+
+BFS:  o(m) o(n)
+1. graph traverse (每个node只经历一遍）
+2. find the shortest path in a simple graph
