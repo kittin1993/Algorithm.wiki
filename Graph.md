@@ -42,3 +42,14 @@ subsets
 ＝> 既是backtrack又是DFS
 
 DFS 其实就是用recursion的方式实现n重循环
+
+### BFS
+典型问题：string transformation 从一个状态到另一个状态， 并且每一次都是1的变换代价， 找一个从起点到终点的最短距离
+        => 一般都是BFS的问题              
+
+其实本题就是一个无向图的最短路问题，从起点到终点的最短路径， 中间的每条路径都为1
+BFS complexity: M个vertex N条edge
+time o(n+m) since m is much larger than n, equals o(m)
+space o(n) every vertex will go into the queue once and get out of the queue once
+
+Word Ladder  -> BFS level order traverse
