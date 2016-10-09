@@ -6,3 +6,5 @@ Tree for string
 
 Add and Search Word - Data structure design
 Using trie to implement the data structure
+
+### Palindrome Pairs
