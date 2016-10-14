@@ -4,9 +4,9 @@ Given an array arr[], size is n
 1. get the sum of first i elements
 2. update the value arr[i] = x
 
-time complexity as o(logn) (Both update and sum)
-space complexiy is o(n)
-time takes to construct the BIT is o(nlogn)
+time complexity as o(logn) (Both update and sum)              
+space complexiy is o(n)             
+time takes to construct the BIT is o(nlogn)               
 
 compared with segment tree, BIT can save space since for segment tree the worst case will use o(n) space
 
@@ -21,11 +21,13 @@ child    parent
 
 ### Construct BItree:             
 1. initialize all elements in BItree to 0              
-2 index traverse from 0 to n                
+2 index traverse from 0 to n       // update all nodes that include this value (logn)           
   a)  get the i = index + 1, BItree[i] += arr[index]
   b)  when i <= n 
       i = next(i)        // next(i) = i + (i & -i)              
       BItree[i] += arr[index]             
+
+complexity: n * logn
 
 ### Get Sum:
 BItree 每一个node都是部分element 的和， construct 之后， 
@@ -35,8 +37,15 @@ getSum(0, index)
    i = parent(i)           
    sum += BItree[i]                   
 
-
+### Update:
 update(index, value)  -> update 所有会被影响的node          
-1. i = index + 1, BIT                 
+1. start from i = index + 1
+   gap = value - original value of arr[index]
+   BItree[i] += gap  
+2. when i <= n              
+   i = next(i)          
+   BItree[i] += gap
+            
 
- 
+
+https://www.youtube.com/watch?v=CWDQJGaN1gY
