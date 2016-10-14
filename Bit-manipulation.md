@@ -33,4 +33,4 @@ x & (x-1) xor x
 
 
 ### Convert a Number to Hexadecimal
->>> zero left shift
+zero left shift ">>>"
