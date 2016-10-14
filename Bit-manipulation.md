@@ -30,3 +30,7 @@ x & (x-1) xor x
 100100 xor
 ----------
 000100
+
+
+### Convert a Number to Hexadecimal
+>>> zero left shift
