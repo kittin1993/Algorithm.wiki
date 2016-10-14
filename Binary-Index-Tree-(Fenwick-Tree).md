@@ -1,8 +1,8 @@
 Problems to solve: 
 
-Given an array arr[], size is n
-1. get the sum of first i elements
-2. update the value arr[i] = x
+Given an array arr[], size is n         
+1. get the sum of first i elements (prefix sum)      
+2. update the value arr[i] = x         
 
 time complexity as o(logn) (Both update and sum)              
 space complexiy is o(n)             
