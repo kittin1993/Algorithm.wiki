@@ -23,9 +23,14 @@ To shuffle an array a of n elements (indices 0..n-1):
   for i from n - 1 downto 1 do                  
        j = random integer with 0 <= j <= i  (random.nextInt(i+1))                 
        exchange a[j] and a[i]          
-   
+
+minimax
+Minimax (sometimes MinMax or MM[1]) is a decision rule used in decision theory, game theory, statistics and philosophy for minimizing the possible loss for a worst case (maximum loss) scenario.
+
+ 
 Questions:
 Shortest Palindrome ??             
 https://discuss.leetcode.com/topic/21068/my-7-lines-recursive-java-solution
+
 
 
