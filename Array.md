@@ -52,5 +52,9 @@ sum[i.....j] = sum[j] - sum[i-1]
 calculate the sum array, it because the maximum value of sum[j] - sum[i]
 like buy stock and sell
 
+### Kth Smallest Element in a Sorted Matrix
+1.Matrix binary search 
+
+
 Questions:
 Next Permutation
