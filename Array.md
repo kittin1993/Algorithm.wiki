@@ -52,9 +52,10 @@ sum[i.....j] = sum[j] - sum[i-1]
 calculate the sum array, it because the maximum value of sum[j] - sum[i]
 like buy stock and sell
 
-### Kth Smallest Element in a Sorted Matrix
-1.Matrix binary search 
-
+### Kth Smallest Element in a Sorted Matrix(Matrix binary search)
+### Find the Duplicate Number
+find the duplicate number & kth smaller element in a sorted matrix belongs to the same type of problem
+两道题都是利用binary search，找到mid之后遍历得到比mid小的个数，根据个数决定是 low = mid + 1 or high = mid
 
 Questions:
 Next Permutation
