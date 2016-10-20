@@ -51,9 +51,10 @@ update(index, value)  -> update 所有会被影响的node
 https://www.youtube.com/watch?v=CWDQJGaN1gY
 
 
-The Skyline Problem
+### The Skyline Problem
 https://discuss.leetcode.com/topic/38065/java-solution-using-priority-queue-and-sweepline        
 https://www.youtube.com/watch?v=GSBLe8cKu0s           
+https://discuss.leetcode.com/topic/22482/short-java-solution
 
 Using maximum priorityqueue to store height, if there is a different value being put in, it must be a part of the skyline.
 The reason to use Maxheap is that when every time there is a higher building comes in, it's left point will be directly added to the result. However, when there is a lower building comes in, it will only be added on the right side of tall building.(when it's left point comes in, it won't be added to the result)
