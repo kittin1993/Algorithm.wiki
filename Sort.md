@@ -1,3 +1,4 @@
+### Comparison Sort: (No better than o(nlogn))
 Insertion Sort:        
 best case: O(n)
 worst case: O(n^2)
