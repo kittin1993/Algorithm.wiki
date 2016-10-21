@@ -28,6 +28,8 @@ brutal force: 两层循环一个起点一个终点遍历一遍
                  
 该种情况下，如果起点为1 那么就浪费了， 因为左边2 比他大，所以他一定没办法得到最大的结果，所以要进行优化  
 
+**Mini Parser**
+
 ### Hash    
 When we want to find 一个value是否存在于一组数之间或者是否有两个数相等，用Hashtable
 
