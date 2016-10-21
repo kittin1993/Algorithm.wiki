@@ -35,5 +35,6 @@ Questions:
 Shortest Palindrome ??             
 https://discuss.leetcode.com/topic/21068/my-7-lines-recursive-java-solution
 
-
+word frequency
+bash script
 
