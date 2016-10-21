@@ -15,3 +15,9 @@ O(n)
 
 Counting Sort:      
 http://www.geeksforgeeks.org/counting-sort/
+
+### Not Comparison Sort:
+Bucket Sort:
+Complexity: o(n)
+**Top K Frequent Elements **  
+using frequent as index for bucket array
