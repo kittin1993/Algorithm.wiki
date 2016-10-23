@@ -104,8 +104,10 @@ Interleaving String
 ### 4) Tree Dp
 Unique Binary Search Trees & II
 
-Largest Divisible Subset
+### Largest Divisible Subset
 Find set not consecutive set -> 因此不一定是紧跟前面的          
 因此如果此时用DP要找前面所有最大的，因此还需要把前面再遍历一遍，此时complexity则变成了o(n^2)
 
 很多题都是这样，如果只是找set，要不就是再遍历一遍，要不就是可能一个数组来记录DP的结果是不够的（e.g up and down 两个数组）
+
+### Backpack 
