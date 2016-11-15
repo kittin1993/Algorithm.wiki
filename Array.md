@@ -57,5 +57,9 @@ like buy stock and sell
 find the duplicate number & kth smaller element in a sorted matrix belongs to the same type of problem
 两道题都是利用binary search，找到mid之后遍历得到比mid小的个数，根据个数决定是 low = mid + 1 or high = mid
 
+
+### Trapping rain water
+从左边扫一遍， 右边扫一遍 找左边最大和右边最大，只要两边都比current大， 就可以trap水
+
 Questions:
 Next Permutation
