@@ -70,8 +70,8 @@ linkedlist is used to keep track of order
 
 Longest consecutive sequence
 
-`如果想在Table/Set/Map 里维持放入的顺序， 用LinkedHashSet/LinkedHashMap            `
-`如果想维持lexicol order, 用TreeMap/TreeSet   `                
+`如果想在Table/Set/Map 里维持放入的顺序， 用LinkedHashSet/LinkedHashMap            `          
+`如果想维持lexicographic order, 用TreeMap/TreeSet   `                
 
 
 ### Heap
