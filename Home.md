@@ -7,7 +7,13 @@ http://stackoverflow.com/questions/4802015/difference-between-null-and-empty-jav
 Input is string, consider the string == null
 
 ### KMP algorithm:
-Find substring in string       
+Search whether a substring existing in one string
+brutal force: two for loop -> complexity O(mn)
+KMP -> time complexity O(m+n)    
+       space complexity O(n)                  
+https://www.youtube.com/watch?v=GTJr8OvyEVQ
+
+key point:看是否substring 内部有重复(abcdaby, ab and ab) 如果内部有重复则不再重复对比（假设y is not matching, 因为前面已经有一个ab, 即使suffix也是prefix，说明原string里一定有一个ab了，那再从c开始重新比较），如果遇到不match的，从不重复的那一位开始比较
 
 ### Reservoir_sampling or Knuth's shuffle
 http://www.geeksforgeeks.org/reservoir-sampling/       
